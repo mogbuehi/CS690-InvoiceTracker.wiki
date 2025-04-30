@@ -52,13 +52,13 @@ Create software that helps the client track projects, invoices and payments for 
 15. Data is stored (text file)
 
 ### Functional and Non-Functional Requirements
-FR1: [FR1 link](https://github.com/mogbuehi/CS690-InvoiceTracker/issues/1)FR1: https://github.com/mogbuehi/CS690-InvoiceTracker/issues/1
-FR2: [FR2 Link](https://github.com/mogbuehi/CS690-InvoiceTracker/issues/2)
-FR3: [FR3 Link](https://github.com/mogbuehi/CS690-InvoiceTracker/issues/3)
-FR4: [FR4 Link](https://github.com/mogbuehi/CS690-InvoiceTracker/issues/4)
-FR5: [FR5 Link](https://github.com/mogbuehi/CS690-InvoiceTracker/issues/5)
-FR6: [FR6 Link](https://github.com/mogbuehi/CS690-InvoiceTracker/issues/6)
-FR7: [FR7 Link](https://github.com/mogbuehi/CS690-InvoiceTracker/issues/7)
-FR8: [FR8 Link](https://github.com/mogbuehi/CS690-InvoiceTracker/issues/8)
-FR9: [FR9 Link](https://github.com/mogbuehi/CS690-InvoiceTracker/issues/9)
-NFR1: [NFR1 Link](https://github.com/mogbuehi/CS690-InvoiceTracker/issues/10)
+* FR1: [FR1 link](https://github.com/mogbuehi/CS690-InvoiceTracker/issues/1)FR1: https://github.com/mogbuehi/CS690-InvoiceTracker/issues/1
+* FR2: [FR2 Link](https://github.com/mogbuehi/CS690-InvoiceTracker/issues/2)
+* FR3: [FR3 Link](https://github.com/mogbuehi/CS690-InvoiceTracker/issues/3)
+* FR4: [FR4 Link](https://github.com/mogbuehi/CS690-InvoiceTracker/issues/4)
+* FR5: [FR5 Link](https://github.com/mogbuehi/CS690-InvoiceTracker/issues/5)
+* FR6: [FR6 Link](https://github.com/mogbuehi/CS690-InvoiceTracker/issues/6)
+* FR7: [FR7 Link](https://github.com/mogbuehi/CS690-InvoiceTracker/issues/7)
+* FR8: [FR8 Link](https://github.com/mogbuehi/CS690-InvoiceTracker/issues/8)
+* FR9: [FR9 Link](https://github.com/mogbuehi/CS690-InvoiceTracker/issues/9)
+* NFR1: [NFR1 Link](https://github.com/mogbuehi/CS690-InvoiceTracker/issues/10)
