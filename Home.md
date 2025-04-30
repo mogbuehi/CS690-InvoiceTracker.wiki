@@ -52,7 +52,7 @@ Create software that helps the client track projects, invoices and payments for 
 15. Data is stored (text file)
 
 ### Functional and Non-Functional Requirements
-* FR1: [FR1 link](https://github.com/mogbuehi/CS690-InvoiceTracker/issues/1)FR1: https://github.com/mogbuehi/CS690-InvoiceTracker/issues/1
+* FR1: [FR1 link](https://github.com/mogbuehi/CS690-InvoiceTracker/issues/1)
 * FR2: [FR2 Link](https://github.com/mogbuehi/CS690-InvoiceTracker/issues/2)
 * FR3: [FR3 Link](https://github.com/mogbuehi/CS690-InvoiceTracker/issues/3)
 * FR4: [FR4 Link](https://github.com/mogbuehi/CS690-InvoiceTracker/issues/4)
