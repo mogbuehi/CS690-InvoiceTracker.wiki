@@ -27,14 +27,23 @@ At the end of the day, Ryan reflects on how much he loves freelancing but feels 
 ## BR1
 BR1: Create software that helps the client track projects, invoices and payments for work that he does for his freelance business.
 
-# Use Case
-* UC1: Track hours
-   * Actor: Freelancer/end user
-   * Flow: 1. User starts work 2. User enters client name 3. User enters start time 4. User does work 5. User enters end time. 6. System calculates time spent. 7. System stores data
-   * Freq. of use: start and end of work
-* UC2: Generate Invoice
-   * Actor: Freelancer/end user
-   * Flow: 1. User requests invoice 2. User enters name of client 3. All work for client is fetched from storage and output to user on screen
-* UC3: Track payment status
-   * Actor: Freelancer/end user
-   * Flow: 1. User checks payment status 2. User enters is they have paid or not into system 3. System stores data
+# UC1
+Actor: Freelancer
+Goal: Track hours, generate invoice, and track payment status
+Freq of use: when working on project (could be daily, dependent on freelancer)
+Flow:
+1. User start work
+2. User enters their client's name
+3. User enters start time
+4. User does work on the project
+5. User enters end time
+6. User enters hourly rate for project
+7. System calculates time spent and money owed based on hourly rate
+8. User asks for invoice
+9. User enters name of client
+10. System collects all hours worked for that client
+11. System calculates money owed based on hourly rate
+12. System displays simple report with hours worked and total money owed. 
+13. User checks payment status of invoice (Paid "Y" or "N")
+14. User enters if user has paid ("Y" or "N")
+15. Data is stored (text file)
