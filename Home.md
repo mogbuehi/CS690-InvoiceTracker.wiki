@@ -29,8 +29,11 @@ Create software that helps the client track projects, invoices and payments for 
 
 ## UC1
 Actor: Freelancer
+
 Goal: Track hours, generate invoice, and track payment status
+
 Freq of use: when working on project (could be daily, dependent on freelancer)
+
 Flow:
 1. User start work
 2. User enters their client's name
