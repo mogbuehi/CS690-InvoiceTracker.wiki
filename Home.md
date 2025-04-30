@@ -25,9 +25,9 @@ At the end of the day, Ryan reflects on how much he loves freelancing but feels 
 ***
 # Business Requirement
 ## BR1
-BR1: Create software that helps the client track projects, invoices and payments for work that he does for his freelance business.
+Create software that helps the client track projects, invoices and payments for work that he does for his freelance business.
 
-# UC1
+## UC1
 Actor: Freelancer
 Goal: Track hours, generate invoice, and track payment status
 Freq of use: when working on project (could be daily, dependent on freelancer)
