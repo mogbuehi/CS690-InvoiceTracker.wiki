@@ -62,3 +62,7 @@ Create software that helps the client track projects, invoices and payments for 
 * FR8: [FR8 Link](https://github.com/mogbuehi/CS690-InvoiceTracker/issues/8)
 * FR9: [FR9 Link](https://github.com/mogbuehi/CS690-InvoiceTracker/issues/9)
 * NFR1: [NFR1 Link](https://github.com/mogbuehi/CS690-InvoiceTracker/issues/10)
+
+# Constraints
+Use of C# (.NET ver. 8)
+User Interface shall be a Console project
