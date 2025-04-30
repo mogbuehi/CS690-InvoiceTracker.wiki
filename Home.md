@@ -28,13 +28,13 @@ At the end of the day, Ryan reflects on how much he loves freelancing but feels 
 Create software that helps the client track projects, invoices and payments for work that he does for his freelance business.
 
 ## UC1
-Actor: Freelancer
+**Actor:** Freelancer
 
-Goal: Track hours, generate invoice, and track payment status
+**Goal:** Track hours, generate invoice, and track payment status
 
-Freq of use: when working on project (could be daily, dependent on freelancer)
+**Freq of use:** when working on project (could be daily, dependent on freelancer)
 
-Flow:
+**Flow:**
 1. User start work
 2. User enters their client's name
 3. User enters start time
