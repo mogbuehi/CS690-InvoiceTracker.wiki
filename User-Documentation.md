@@ -7,7 +7,7 @@ This document is intended for user of the software. It will show you how to run 
 * First enter the name of the client you want to create or view invoices for:
 ![Screenshot 2025-05-02 190250](https://github.com/user-attachments/assets/637f00cd-a6e1-4ef9-9059-ede8f26ec5d4)
 
-You will then be given three options: log, view, exit:
+* You will then be given three options: log, view, exit:
 * `log` allows you to enter your work session info for the client such as start time, end time and your hourly rate
 ![image](https://github.com/user-attachments/assets/bc45707c-c475-4733-95d5-a62e5c490382)
 ![image](https://github.com/user-attachments/assets/90b65980-3c98-4cba-ba0a-8d63de2e2a3c)
