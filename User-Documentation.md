@@ -20,4 +20,5 @@ This document is intended for user of the software. It will show you how to run 
 ![image](https://github.com/user-attachments/assets/ab484e5b-c15f-4e38-aee4-9dcfe34932f8)
 * Your invoice will be titled `[client name]_invoice.txt`
 
-* If you would like to exit the program at anytime and start over from the beginning, hit "Ctrl + C" on Windows or "Command + C" on Mac to exit the process. 
+* `exit` will close the program
+* Also, if you would like to exit the program at anytime, use your keyboard and hit "Ctrl + C" on Windows or "Command + C" on Mac to exit the process. 
